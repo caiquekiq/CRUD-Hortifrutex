@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <title>Lista</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Lista de Itens</h1>
+            <img src="src/logo.png" alt="Logo HortifruTEX">
+        </header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="lista.html">Lista</a>
+        </nav>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Nome</th>
+                    <th>Código</th>
+                    <th>Quantidade</th>
+                    <th>Preço</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaProdutos"></tbody>
+        </table>
+        <div id="popup">
+            <form class="popupEditar" onsubmit="event.preventDefault()">
+                <h3>Editar Item</h3>
+                <input id="nomeEditado" placeholder="Nome do Produto" type="text" required>
+                <input id="codigoEditado" placeholder="Código do Produto" type="number" required>
+                <input id="quantidadeEditado" placeholder="Quantidade do Produto" type="number" required>
+                <input id="precoEditado" placeholder="Preço do Produto" type="number" required><br>
+                <button id="botaoEditar" onclick="salvarEdicao()" type="button">Alterar</button>
+                <button id="fecharPopup" onclick="fecharPopup()">Fechar</button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <img src="src/facebook.png" alt="Logo Facebook">
+        <img src="src/instagram.webp" alt="Logo Instagram">
+        <p>HortifruTEX<br>O seu Hortifruti tecnológico!</p>
+    </footer>
+    <script src="../JS/lista.js"></script>
+</body>
+</html>

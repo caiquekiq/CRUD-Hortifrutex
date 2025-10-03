@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <title>Cadastro</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Cadastrar Itens</h1>
+            <img src="src/logo.png" alt="Logo HortifruTEX">
+        </header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="lista.html">Lista</a>
+        </nav>
+        <form id="formularioEntrada">
+            <div id="containerInput">
+                <input id="nome" placeholder="Nome do Produto" type="text" required>
+                <input id="codigo" placeholder="Código do Produto" type="number" required>
+                <input id="quantidade" placeholder="Quantidade do Produto" type="number" required>
+                <input id="preco" placeholder="Preço do Produto (R$)" type="number" required>
+            </div>
+                <button id="botaoInserir" event="submit">Inserir</button>
+        </div>
+        <div id="popup">
+            <div class="popupConfirma">
+                <h3>Produto Registrado com Sucesso!</h3>
+                <button onclick="fecharPopup()">OK</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <img src="src/facebook.png" alt="Logo Facebook">
+        <img src="src/instagram.webp" alt="Logo Instagram">
+        <p>HortifruTEX<br>O seu Hortifruti tecnológico!</p>
+    </footer>
+    <script src="../JS/cadastro.js"></script>
+</body>
+</html>
